@@ -41,6 +41,11 @@ cargo run --bin alice -- --bob-address 127.0.0.1:8081 --key 0123456789abcdef0123
 3. **Eve** exploits this oracle to decrypt messages byte-by-byte (~4096 queries per 48-byte message)
 4. **Eve Sniffer** positions herself between Alice and Bob, automatically attacking intercepted traffic
 
+https://github.com/user-attachments/assets/603449c5-10ab-4ae4-b597-17fbdfb82301
+
+*Live demonstration of the complete MITM padding oracle attack showing real-time message interception and decryption*
+
+
 ## Attack Results
 
 The attack successfully decrypts encrypted messages, revealing content like:
