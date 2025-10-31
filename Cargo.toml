@@ -1,0 +1,31 @@
+[package]
+name = "padding_oracle"
+version = "0.1.0"
+edition = "2021"
+
+# Binaries for padding oracle attack demonstration
+[[bin]]
+name = "alice"
+path = "src/bin/alice.rs"
+
+[[bin]]
+name = "bob"
+path = "src/bin/bob.rs"
+
+[[bin]]
+name = "eve"
+path = "src/bin/eve.rs"
+
+[[bin]]
+name = "eve_sniffer"
+path = "src/bin/eve_sniffer.rs"
+
+[dependencies]
+aes = "0.8.2"
+rand = "0.8.5"
+base64 = "0.21.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+clap = { version = "4.0", features = ["derive"] }
+hex = "0.4.3"

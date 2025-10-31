@@ -1,0 +1,3 @@
+cargo:rerun-if-changed=build/main.rs
+cargo:rustc-env=TYPENUM_BUILD_CONSTS=/home/meranco/Documents/CySec/threat analysis/presentation/padding_oracle/target/release/build/typenum-d2f617efa73987b4/out/consts.rs
+cargo:rustc-env=TYPENUM_BUILD_OP=/home/meranco/Documents/CySec/threat analysis/presentation/padding_oracle/target/release/build/typenum-d2f617efa73987b4/out/op.rs
